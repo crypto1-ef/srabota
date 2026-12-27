@@ -1,0 +1,8 @@
+"""
+SRA Bot Configuration
+"""
+
+BOT_TOKEN = "8647270654:AAEABoZEdXAD3fSVXNWpXTitP4J1Licw-ug"
+ADMIN_ID = 6630300130
+
+DATABASE_PATH = "sra.db"
